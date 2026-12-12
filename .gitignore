@@ -1,0 +1,4 @@
+DanZo/
+__pycache__/
+*.pyc
+.env
